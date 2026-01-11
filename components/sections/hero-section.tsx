@@ -35,13 +35,17 @@ export function HeroSection({ language }: HeroSectionProps) {
 
   return (
     <section className="relative min-h-screen w-full flex items-center justify-center overflow-hidden">
-     <div className="absolute inset-0 z-0">
-  <img
-    src="/bggif/hero.bg.gif"
-    alt=""
-    
+    <div className="absolute inset-0 z-0">
+  <video
+    autoPlay
+    loop
+    muted
+    playsInline
+    preload="metadata"
     className="w-full h-full object-cover"
-  />
+  >
+    <source src="/bgvideo/herovideo.mp4" type="video/mp4" />
+  </video>
 
   <div className="absolute inset-0 bg-gradient-to-br from-[#F4F2E7]/70 via-[#566238]/55 to-[#AEBd71]/45" />
 </div>
